@@ -1,4 +1,4 @@
-## Testing LLMs reasoning capabilities over OWL DL ontologies
+## Testing LLMs reasoning capabilities over OWL 2 QL ontologies
 This project was developed as part of the *Knowledge Representation and Semantic Technologies* course with the aim of comparing the reasoning capabilities of LLMs over OWL ontologies against [Protégé](https://protege.stanford.edu), a tool that allows to build owl ontologies and that implements different automated reasoning algorithms.
 
 More precisely, here I test **ChatGPT-5.2** and **Google gemini-3-flash-preview** in the following three tasks:
